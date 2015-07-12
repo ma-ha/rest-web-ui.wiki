@@ -1,0 +1,51 @@
+Welcome to the REST-web-UI wiki!
+
+This framework helps you to render a "portal" GUI for a RESTful web service just using the browser:
+* without any HTML/CSS coding 
+* define web GUI completely descriptive: human readable JSON text file
+* no HTML generation in any application server backend
+* fast, scalable, extensible
+
+OK, you still have to describe the web GUI in JSON format, but you can use [http://mh-svr/portal/ this tool] to make it a lot easier. 
+
+Example GUI definitin:
+ {
+ "layout": {
+   "title": "Title",
+   "header": { 
+     "logoURL": "logo.png"
+   },
+   "rows": [
+     {
+       "rowId": "myBlog",
+       "height": "185px", "decor" : "decor",
+       "resourceURL": "blog",
+       "type": "pong-list"
+     },
+     {
+       "rowId": "r1",
+       "height": "450px",
+       "cols": [
+         {
+           "columnId": "tbl",
+           "width": "40%", "decor" : "decor",
+           "resourceURL": "resX",
+           "type": "pong-table",
+           "actions" : [ { "actionName": "Help", "type": "pong-help" } ]
+         },
+         {
+           "columnId": "plot",
+           "width": "60%", "decor" : "decor",
+           "resourceURL": "gnuplot",
+           "callback": "grmh()",
+           "actions" : [ { "actionName": "Config", "type": "modal-form" },{ "actionName": "fullWidth" } ]
+         }
+       ]
+     }
+   ],
+   "footer": {
+     "copyrightText": "Copyright 2013, MH.",
+     "linkList": [ { "text":"Impressum", "url": "impress.html"}, { "text":"Privacy Note", "url": "privacy.html"} ]	
+   }
+  }
+ }
