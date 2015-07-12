@@ -18,7 +18,7 @@ Modules coming with the framework have the naming convention <code>pong-<modulen
   };
 The function should be in the module JS file, loaded by step one. 
 
-It is always a good idea, to start all your <hook function name> with your module name, to prevent name collisions with other modules. 
+It is always a good idea, to start all your "hook function name" with your module name, to prevent name collisions with other modules. 
 
 There are some hooks available, for example a modal-form hook. You can have a look at these modules to get more insight.
 
