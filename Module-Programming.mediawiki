@@ -265,10 +265,8 @@ The language is setting the language code using the <code>lang</code> GET parame
 TODO: PoNG will pass the "lang" in the "Accept Language" HTML header field for access of backend resources.
 
 Please use the <code>$.i18n( ... )</code> JS method to lookup labels and text in the requested language setting. Example JS code:
- <pre>
- <nowiki>
+<pre><nowiki>
     var linkHtml= '<a href="' + lnk.url + '">' + $.i18n( lnk.text ) +'</a>';
- </nowiki>
- </pre>
+</nowiki></pre>
 
 The used I18N package can also do some grammar, plural and gender things. Please refer the [https://github.com/wikimedia/jquery.i18n/blob/master/README.md  jquery.i18n documentation] for details.
