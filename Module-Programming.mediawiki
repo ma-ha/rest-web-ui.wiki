@@ -60,7 +60,7 @@ Function Parameters:
 === addFooterHtml Hook ===
 This is called when the footer is created. You can use this to add HTML or script code to the footer div. 
 
-[[Structure Specification|Structure definition]]: in footer can define property-array 
+[[Structure scpecification]]: in footer can define property-array 
 * <code>"modules" : [ { "id": "<module-id>", '''"type": "<module-name>", "param": {<your-optional-parameters>}''' }, ... ] </code>
 Function Parameters:
 * id (the id of the resource, as specified in the modules list in the structure file)
@@ -68,7 +68,7 @@ Function Parameters:
 * pram (optional parameter object)
 
 === addActionBtn Hook  === 
-[[Structure Specification|Structure definition]]: in rows or cols you can define property-array 
+[[structure scpecification]]: in rows or cols you can define property-array 
 * <code>"actions" : [ { "actionName": "<name>", '''"type": "<module-name>"''' }, ... ] </code>
 Function Parameters:
 * id (the id of the resource, as specified in the structure file)
