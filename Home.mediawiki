@@ -1,7 +1,7 @@
 Welcome to the REST-web-UI WIKI!
 
 This framework helps you to render a "portal" GUI for a RESTful web service just using the browser:
-* without any HTML/CSS coding 
+* without HTML/JS/CSS coding 
 * define web GUI completely descriptive: human readable JSON text file
 * can run in web server (e.g Apache) or starting from file system
 * no server side HTML generation required (JEE, Spring, PHP, nodejs, ...) 
