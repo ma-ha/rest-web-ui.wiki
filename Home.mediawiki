@@ -51,4 +51,4 @@ Example GUI definition:
   }
  }
 
-Complete [[structure scpecification]].
+Complete [[structure specification is documented here in the WIKI]].
