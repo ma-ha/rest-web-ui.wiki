@@ -254,3 +254,21 @@ At least you should prepare a custom css file for your module with the same name
 
 Example: '''modules/my-module/my-module'''
  #myModuleBtn { font-size:10pt; }
+
+== I18N ==
+Internationalization is supported by default, i.e. changing the language of labels and text on the page.
+
+A user can switch the language, if you use the the [https://github.com/ma-ha/rest-web-ui/tree/master/html/modules/i18n i18n module] in the header.
+
+The language is setting the language code using the <code>lang</code> GET parameter. Default language is "EN". Please use this setting to load content in the specific language from the resources.
+
+TODO: PoNG will pass the "lang" in the "Accept Language" HTML header field for access of backend resources.
+
+Please use the <code>$.i18n( ... )</code> JS method to lookup labels and text in the requested language setting. Example JS code:
+ <pre>
+ <nowiki>
+    var linkHtml= '<a href="' + lnk.url + '">' + $.i18n( lnk.text ) +'</a>';
+ </nowiki>
+ </pre>
+
+The used I18N package can also do some grammar, plural and gender things. Please refer the [https://github.com/wikimedia/jquery.i18n/blob/master/README.md  jquery.i18n documentation] for details.
