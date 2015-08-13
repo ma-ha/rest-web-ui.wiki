@@ -27,3 +27,5 @@ The following option in the <code>/etc/default/docker</code> file enables the Do
 Details about this example:
 * The Docker API is a nice RESTful API and straight forward. A detailed [http://docs.docker.com/reference/api/docker_remote_api_v1.17/#list-containers documentation of the Docker API is on the Docker docu page].
 * [http://mh-svr.de/portal/svc/layout.php?page=nRBs3E9sQp Page specification file] of this example
+* The example demonstrates a nice feature: The input form defines also the endpoint URL of the service, used in the action button.
+* Another thing to mention: in the right "docu view" a form is "misused" to display static help content.
