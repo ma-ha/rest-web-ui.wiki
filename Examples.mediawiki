@@ -12,6 +12,10 @@ The demo page searches item by keyword in Ebay. Per pull down you can specify th
 
 [http://mh-svr.de/portal/show.php?layout=57aqwA687d EBay search API example
 
+Details about this example:
+* The Ebay API is not really RESTful, also the JSON is a very generic and annoying nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay developer site].
+* [http://mh-svr.de/portal/svc/layout.php?page=57aqwA687d Page specification file]
+
 == Docker API example ==
 To run this example you need a Docker installation somewhere and the remote API must be enabled.
 
@@ -19,6 +23,7 @@ The following option in the <code>/etc/default/docker</code> file enables the Do
  DOCKER_OPTS="-H tcp://127.0.0.1:4243 -H unix:///var/run/docker.sock --api-enable-cors"
 
 [http://mh-svr.de/portal/show.php?layout=nRBs3E9sQp Docker API example shows docker containers]
+
 Details about this example:
-* The Ebay API is not really RESTful, also the JSON is a very generic and annoying nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay developer site].
-* [http://mh-svr.de/portal/svc/layout.php?page=57aqwA687d Page specification file]
+* The Docker API is a nice RESTful API and straight forward. A detailed [http://docs.docker.com/reference/api/docker_remote_api_v1.17/#list-containers documentation of the Docker API is on the Docker docu page].
+* [http://mh-svr.de/portal/svc/layout.php?page=nRBs3E9sQp Page specification file] of this example
