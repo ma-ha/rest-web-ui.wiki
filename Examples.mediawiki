@@ -10,7 +10,15 @@ Details about this example:
 == eBay API: Input Form and Result Table ==
 The demo page searches item by keyword in Ebay. Per pull down you can specify the Ebay site to search in. The table displays the result set including preview images.
 
-[http://mh-svr.de/portal/show.php?layout=57aqwA687d EBay search API example]
+[http://mh-svr.de/portal/show.php?layout=57aqwA687d EBay search API example
+
+== Docker API example ==
+To run this example you need a Docker installation somewhere and the remote API must be enabled.
+
+The following option in the <code>/etc/default/docker</code> file enables the Docker remote API on your Docker host:
+ DOCKER_OPTS="-H tcp://127.0.0.1:4243 -H unix:///var/run/docker.sock --api-enable-cors"
+
+[http://mh-svr.de/portal/show.php?layout=nRBs3E9sQp Docker API example shows docker containers]
 Details about this example:
 * The Ebay API is not really RESTful, also the JSON is a very generic and annoying nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay developer site].
 * [http://mh-svr.de/portal/svc/layout.php?page=57aqwA687d Page specification file]
