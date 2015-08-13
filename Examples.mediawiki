@@ -4,13 +4,13 @@ This demo loads content from Wikipedia via its REST/JSON API and renders it in a
 [http://mh-svr.de/portal/show.php?layout=MoGiuwzxzh MediaWiki API example using Wikipedia]
 
 Details about this example:
-* [http://mh-svr.de/portal/svc/layout.php?page=MoGiuwzxzh Page specification file]
-* Wikipedia is based on MediaWiki software, which is PHP pased. Thats not bad, but the API is not RESTful. You can find all the details in the [https://www.mediawiki.org/wiki/API:Main_page MediaWiki API documentation wiki].
+* [The http://mh-svr.de/portal/svc/layout.php?page=MoGiuwzxzh Page specification file] for this portal is really short and simple.
+* Wikipedia is based on MediaWiki software, which is PHP based. That's not bad, but the API is not RESTful. You can find all the details in the [https://www.mediawiki.org/wiki/API:Main_page MediaWiki API documentation wiki].
 
 == eBay API: Input Form and Result Table ==
 The demo page searches item by keyword in Ebay. Per pull down you can specify the Ebay site to search in. The table displays the result set including preview images.
 
 [http://mh-svr.de/portal/show.php?layout=57aqwA687d EBay search API example]
 Details about this example:
-* The Ebay API is not really RESTful, also the JSON is a very generic and anyoing nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay devloper site].
+* The Ebay API is not really RESTful, also the JSON is a very generic and annoying nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay developer site].
 * [http://mh-svr.de/portal/svc/layout.php?page=57aqwA687d Page specification file]
