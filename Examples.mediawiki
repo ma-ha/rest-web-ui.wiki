@@ -10,7 +10,7 @@ Details about this example:
 == eBay API: Input Form and Result Table ==
 The demo page searches item by keyword in Ebay. Per pull down you can specify the Ebay site to search in. The table displays the result set including preview images.
 
-[http://mh-svr.de/portal/show.php?layout=57aqwA687d EBay search API example
+[http://mh-svr.de/portal/show.php?layout=57aqwA687d EBay search API example]
 
 Details about this example:
 * The Ebay API is not really RESTful, also the JSON is a very generic and annoying nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay developer site].
