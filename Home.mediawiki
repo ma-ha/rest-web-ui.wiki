@@ -6,6 +6,7 @@ This framework helps you to render a "portal" GUI for a RESTful web service just
 * can run in web server (e.g Apache) or starting from file system
 * no server side HTML generation required (JEE, Spring, PHP, nodejs, ...) 
 * fast, scalable, [[Module Programming|extensible]]
+* easy and CSS friendly arrangement of views (just rows and columns nested in each other)
 
 OK, you still have to describe the web GUI in JSON format, but you can use [http://mh-svr.de/portal/ this tool] to make it a lot easier. 
 
