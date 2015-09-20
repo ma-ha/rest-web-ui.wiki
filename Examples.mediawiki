@@ -16,6 +16,10 @@ Details about this example:
 * The Ebay API is not really RESTful, also the JSON is a very generic and annoying nesting of arrays. You can find a detailed [http://developer.ebay.com/Devzone/finding/CallRef/findItemsByKeywords.html Ebay API documentation on the Ebay developer site].
 * [http://mh-svr.de/portal/svc/layout.php?page=57aqwA687d Page specification file]
 
+== Map and Geo Coding Example ==
+* [http://mh-svr.de/portal/show.php?layout=eoDjrkRnv Map with location search form]
+* [http://mh-svr.de/portal/svc/layout.php?page=eoDjrkRnv Page specification file]
+
 == Docker API example ==
 To run this example you need a Docker installation somewhere and the remote API must be enabled.
 
