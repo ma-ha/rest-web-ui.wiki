@@ -169,11 +169,12 @@ Resource Fields:
 ** After building up the HTML for the resource these JavaScript function is called. 
 *** example <code>"callback": "startAnimation()"</code>
 * '''<code>type</code>'''
-** Specify the [[Modules|plug-in module]] to use.
+** Specify the view (plug-in module type) to use.
 *** example:  <code>"type": "pong-table"</code>
 * '''<code>moduleConfig</code>'''
 ** By default the meta description of the resource is located at the <code>resourceURL</code>, here you can embed it. The PHP backend does ist ths way to make it configurable.
- 
+=== View Types (Plug-Ins) ===
+You can use all view module plug ins specified in the [https://github.com/ma-ha/rest-web-ui/tree/master/html/modules modules library].
 ==== Example ====
 This is a page with a header, one huge resource DIV and a footer. 
  {
