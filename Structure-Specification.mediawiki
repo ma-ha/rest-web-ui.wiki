@@ -77,9 +77,15 @@ Header structure:
 * '''<code>modules</code>''' (optional) Array of objects
 ** '''<code>id</code>''' (String)
 ** '''<code>type</code>''' (String)
-*** defines the [[Modules#Header_Modules|header module]] and hook to be loaded
+*** defines the "header module" and hook to be loaded
 ** '''<code>param</code>''' (Object)
 *** any JSON structure of parameters for the hook 
+
+Available header module plug-ins:
+* [https://github.com/ma-ha/rest-web-ui/tree/master/html/modules/pong-navbar Navigation bar]
+* [https://github.com/ma-ha/rest-web-ui/tree/master/html/modules/i18n I18N: switch portal languages]
+* [https://github.com/ma-ha/rest-web-ui/tree/master/html/modules/pong-security Security: Do an OAuth login]
+* [https://github.com/ma-ha/rest-web-ui/tree/master/html/modules/pong-session Session: Maintain session objects]
 
 ==== JSON Example Header Structure ====
  {
