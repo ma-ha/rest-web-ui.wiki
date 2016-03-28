@@ -1,4 +1,3 @@
-Please have a look at the other [[Modules|standard modules]]. 
 == Basic Module Concept ==
 Modules are defined in the file <code>modules/portal-ng-modules.js</code>. The modules are ".js" files in the subdirectory <code>modules/<modulename></code>.
 
@@ -201,14 +200,14 @@ Examples:
      hooks": [
         ...
      ]
-};
-moduleMap[ "jquery-syntax" ] = {
-	"name": "jquery-syntax",
-	"hooks": [
-		...
-	],
-    "include":[ "syntax/jquery.syntax.js", "syntax/jquery.syntax.cache.js" ]
-};
+ };
+ moduleMap[ "jquery-syntax" ] = {
+     "name": "jquery-syntax",
+     "hooks": [
+         ...
+     ],
+     "include":[ "syntax/jquery.syntax.js", "syntax/jquery.syntax.cache.js" ] 
+ };
 
 
 == Module Example ==
