@@ -191,6 +191,26 @@ e.g.
 or
  setModuleData( "itemTblContent", dataObj, null );
 
+=== Module dependencies ===
+Modules can be build up on other modules or include 2rd party JS libraries:
+
+Examples:
+ moduleMap[ "pong-easytable" ] = {
+     "name": "pong-easytable",
+     "requires": [ "pong-table" ],
+     hooks": [
+        ...
+     ]
+};
+moduleMap[ "jquery-syntax" ] = {
+	"name": "jquery-syntax",
+	"hooks": [
+		...
+	],
+    "include":[ "syntax/jquery.syntax.js", "syntax/jquery.syntax.cache.js" ]
+};
+
+
 == Module Example ==
 === modules/portal-ng-modules.js ===
 To define the module and the hook functions in the modules file, you need to
@@ -207,15 +227,14 @@ To define the module and the hook functions in the modules file, you need to
 
 === modules/my-module/my-module.js ===
 Implement you module script:
-<pre>
+
  log( "my-module", "Loading Module");
- &nbsp;
  function myModuleAddActionBtn( id, name, resourceURL ) {
     log( "my-module", "myModuleAddActionBtn:  " + name );
     var html = '<button id="myModuleBtn'+id+'>...</button><div id="myModuleDlg'+id+'">...</div><script>....</script>';
     return html;
  }
-</pre>
+
 Please be prepared, that the the hook may be used more than once. So as seen in the example, you should use the <code>id</code> from the parameters in the HTML id to keep it unique.
 
 It may be required to have the modal form <code>div</code> empty, so you can load it in a later stage of the life cycle. You can use the <code>creModal</code> hook to load it asynchronous. If you do this, you are responsible to keep your HTML ids in sync in both hook functions.
